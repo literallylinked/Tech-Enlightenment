@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "RSR",
+    "PPP"
+  ],
+  "key": {
+    "P": { "item": "minecraft:paper" },
+    "R": { "item": "minecraft:redstone" },
+    "S": { "item": "minecraft:string" }
+  },
+  "result": {
+    "id": "tech_enlightenment:os_boot_tape",
+    "count": 1
+  }
+}

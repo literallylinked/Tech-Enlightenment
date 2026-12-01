@@ -1,0 +1,22 @@
+{
+  "itemGroup.tech_enlightenment": "Tech Enlightenment",
+  "block.tech_enlightenment.computer_terminal": "Prototype Computer Terminal",
+  "item.tech_enlightenment.computer_terminal": "Prototype Computer Terminal",
+  "item.tech_enlightenment.os_boot_tape": "Cobblestone OS Boot Tape",
+  "gui.tech_enlightenment.install_os": "Install boot tape",
+  "gui.tech_enlightenment.open_browser": "Cobblestone Browser",
+  "gui.tech_enlightenment.home": "Home",
+  "gui.tech_enlightenment.play": "Play",
+  "gui.tech_enlightenment.power_on": "POWER ON",
+  "gui.tech_enlightenment.power_off": "POWER OFF",
+  "gui.tech_enlightenment.url": "YouTube URL",
+  "gui.tech_enlightenment.youtube_url_hint": "https://youtu.be/...",
+  "message.tech_enlightenment.power_on_first": "Power on the computer before installing an OS.",
+  "message.tech_enlightenment.boot_tape_required": "Put a Cobblestone OS boot tape in your inventory first.",
+  "message.tech_enlightenment.os_installed": "Cobblestone OS installed. The browser is ready.",
+  "message.tech_enlightenment.invalid_youtube_url": "Enter a valid HTTPS YouTube link.",
+  "message.tech_enlightenment.waterframes_missing": "WaterFrames is not installed; the URL was saved on this computer.",
+  "message.tech_enlightenment.waterframes_display_missing": "Place a WaterFrames display within 12 blocks to play the video.",
+  "message.tech_enlightenment.waterframes_rejected": "WaterFrames rejected the link. Check its URL whitelist and display permissions.",
+  "message.tech_enlightenment.waterframes_opened": "YouTube link sent to the nearby WaterFrames display."
+}
