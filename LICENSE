@@ -1,21 +1,27 @@
-Copyright (c) 2026 LiterallLinked. All Rights Reserved.
+Copyright (c) 2026 LiterallyLinked. All Rights Reserved.
 
 1. GRANT OF PERSONAL USE LICENSE
-Permission is hereby granted to individuals to download and use the compiled binary 
-releases of this software ("Tech Enlightenment") strictly for personal, non-commercial 
-gameplay within Minecraft.
+Permission is hereby granted to individuals to download and use the official compiled 
+binary releases of this software ("Tech Enlightenment") obtained from the author's 
+official GitHub or Modrinth pages strictly for personal, non-commercial gameplay 
+within Minecraft.
 
-2. RESTRICTIONS (ALL RIGHTS RESERVED)
-Except as expressly permitted in Section 1, no part of this software, source code, 
+2. MODPACK PERMISSION
+Permission is granted to include this mod in public or private modpacks hosted on 
+Modrinth, provided the mod is downloaded directly through Modrinth's official API/launcher 
+system and is not re-hosted as a standalone file.
+
+3. RESTRICTIONS (ALL RIGHTS RESERVED)
+Except as expressly permitted in Sections 1 and 2, no part of this software, source code, 
 compiled binaries (.jar), textures, models, or associated assets may be:
   a) Redistributed, re-uploaded, mirrored, or hosted on any third-party website, 
-     mod launcher, or file-sharing service (including but not limited to CurseForge, 
-     Modrinth, PlanetMinecraft, or unauthorized mod repost sites);
+     mod launcher, or file-sharing service (including unauthorized mod repost sites) 
+     without the prior written permission of the copyright holder;
   b) Modified, decompiled, reverse-engineered, or used to create derivative works;
-  c) Sold, monetized, or used for any commercial purpose;
-  d) Included in public modpacks without the prior written permission of the copyright holder.
+  c) Sold, monetized, or used for any commercial purpose by anyone other than the 
+     copyright holder.
 
-3. DISCLAIMER OF WARRANTY
+4. DISCLAIMER OF WARRANTY
 THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, 
 INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A 
 PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE 
