@@ -1,33 +1,41 @@
 # Tech Enlightenment (NeoForge 1.21.1)
 
-Welcome to the official repository for **Tech Enlightenment**, featured on my YouTube channel **LiterallyLinked(https://www.youtube.com/@LiterallyLinked)**!
-
----
-
-## 📥 How to Download & Install
-
-1. Go to the **[Releases](../../releases)** page on the right side of this repository and download the latest `tech_enlightenment-x.x.x.jar` file.
-2. Install **Minecraft 1.21.1** with **NeoForge**.
-3. Download the required dependency mods for **NeoForge 1.21.1**:
-   * **CreativeCore** (by CreativeMD)
-   * **WaterFrames** (by SrRapero720)
-   * **WaterMedia** (by SrRapero720)
-4. Place `tech_enlightenment-x.x.x.jar` along with the three dependency `.jar` files into your Minecraft `mods` folder.
-5. Launch the game and enjoy!
+Welcome to **Tech Enlightenment**, a Minecraft mod created and featured on my YouTube channel **[LiterallyLinked](https://www.youtube.com/@LiterallyLinked)**!
 
 ---
 
 ## ✨ Features
 
-* **Computer Terminal:** Craft and power up an interactive in-game computer terminal.
-* **OS Boot Tape:** Craftable boot media to initialize your terminal system.
-* **Media Playback Integration:** Connects seamlessly with nearby **WaterFrames** displays to play media directly in your world.
+* **Computer Terminal:** Craft and power up an interactive in-game computer terminal block.
+* **OS Boot Tape:** Craftable boot media required to initialize and boot up your terminal system.
+* **In-World Media Playback:** Connects seamlessly with nearby **WaterFrames** screens so you can play videos and media directly inside your Minecraft world.
 
 ---
 
-## 🐛 Found a Bug?
+## 📦 Required Dependencies (NeoForge 1.21.1)
 
-If you run into a crash or bug while playing, please open an **[Issue](../../issues)** on this repository and attach your `latest.log` or crash report so I can look into it for a future video update!
+To run **Tech Enlightenment**, you must also install these three dependency mods for **Minecraft 1.21.1 (NeoForge)**:
+
+* **CreativeCore** (by CreativeMD)
+* **WaterFrames** (by SrRapero720)
+* **WaterMedia** (by SrRapero720)
+
+*(If you install through the **Modrinth App**, these dependencies will download automatically).*
+
+---
+
+## 📥 Installation
+
+1. Install **Minecraft 1.21.1** with the **NeoForge** mod loader.
+2. Download the latest `tech_enlightenment-x.x.x.jar` from **Modrinth** or the **[GitHub Releases](../../releases)** page.
+3. Place `tech_enlightenment-x.x.x.jar` and the three required dependency `.jar` files into your Minecraft `mods` folder.
+4. Launch the game and start building!
+
+---
+
+## 🐛 Bug Reports & Feedback
+
+Found a bug or crash? Please open an **[Issue](../../issues)** on GitHub and include your `latest.log` or crash report so I can look into it for a future video update!
 
 ---
 
@@ -35,7 +43,7 @@ If you run into a crash or bug while playing, please open an **[Issue](../../iss
 
 **Copyright © 2026 LiterallyLinked. All Rights Reserved.**
 
-* **Allowed:** Downloading official releases from this GitHub page for personal gameplay and recording videos/streams (crediting the channel is appreciated!).
-* **Not Allowed:** Re-uploading this mod to other websites, distributing modified versions, or adding it to public modpacks without explicit written permission.
+* **Allowed:** Downloading from official Modrinth/GitHub pages for personal gameplay, showcasing in YouTube videos/streams (crediting **LiterallyLinked** is appreciated!), and including in Modrinth modpacks via Modrinth's platform.
+* **Not Allowed:** Re-uploading this mod to third-party websites or distributing modified versions without written permission.
 
-See the [LICENSE](LICENSE) file for the full legal terms.
+See the [LICENSE](LICENSE) file for the full terms.
