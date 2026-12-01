@@ -1,5 +1,22 @@
-Copyright (c) 2026 Literally Linked. All Rights Reserved.
+Copyright (c) 2026 LiterallLinked. All Rights Reserved.
 
-No part of this software, source code, or associated assets may be reproduced,
-distributed, modified, or transmitted in any form or by any means, without the
-prior written permission of the copyright holder.
+1. GRANT OF PERSONAL USE LICENSE
+Permission is hereby granted to individuals to download and use the compiled binary 
+releases of this software ("Tech Enlightenment") strictly for personal, non-commercial 
+gameplay within Minecraft.
+
+2. RESTRICTIONS (ALL RIGHTS RESERVED)
+Except as expressly permitted in Section 1, no part of this software, source code, 
+compiled binaries (.jar), textures, models, or associated assets may be:
+  a) Redistributed, re-uploaded, mirrored, or hosted on any third-party website, 
+     mod launcher, or file-sharing service (including but not limited to CurseForge, 
+     Modrinth, PlanetMinecraft, or unauthorized mod repost sites);
+  b) Modified, decompiled, reverse-engineered, or used to create derivative works;
+  c) Sold, monetized, or used for any commercial purpose;
+  d) Included in public modpacks without the prior written permission of the copyright holder.
+
+3. DISCLAIMER OF WARRANTY
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, 
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A 
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE 
+LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
