@@ -1,47 +1,41 @@
-# Tech Enlightenment
+# Tech Enlightenment (NeoForge 1.21.1)
 
-Tech Enlightenment is a Minecraft 1.21.1 NeoForge mod built with Java 21.
+Welcome to the official repository for **Tech Enlightenment**, featured on my YouTube channel **[Your YouTube Channel Name]([Your YouTube Channel URL])**!
 
-## First machine
+---
 
-The Prototype Computer Terminal starts with a BIOS. Power it on, craft a
-Cobblestone OS Boot Tape, and click **Install boot tape** to install Cobblestone
-OS and unlock the browser.
+## 📥 How to Download & Install
 
-The browser accepts HTTPS YouTube links. When WaterFrames is installed, it sends
-the link to the nearest WaterFrames display within 12 blocks and opens that
-display's controls. WaterFrames keeps control of its URL whitelist and
-permissions. The terminal provides NeoForge `Capabilities.EnergyStorage.BLOCK`
-for FE networks, including compatible Create: Power Grid setups. The BIOS
-reports whether Create, Create: Power Grid, and the bundled Create Aeronautics
-mod are present.
+1. Go to the **[Releases](../../releases)** page on the right side of this repository and download the latest `tech_enlightenment-x.x.x.jar` file.
+2. Install **Minecraft 1.21.1** with **NeoForge**.
+3. Download the required dependency mods for **NeoForge 1.21.1**:
+   * **CreativeCore** (by CreativeMD)
+   * **WaterFrames** (by SrRapero720)
+   * **WaterMedia** (by SrRapero720)
+4. Place `tech_enlightenment-x.x.x.jar` along with the three dependency `.jar` files into your Minecraft `mods` folder.
+5. Launch the game and enjoy!
 
-The terminal shows Minecraft time, FE storage, Serene Seasons data when
-available, and Cold Sweat or Tough As Nails temperature data. Without a
-temperature mod it displays **Temperature mod not found**.
+---
 
-The first model is an intentionally improvised lab prototype with taped
-patches, a rough power switch, and a boot-tape item. The earlier laptop assets
-are not used. The terminal uses a regular NeoForge block entity and has no
-Aeronautics hard dependency; movement behavior should be confirmed against the
-specific Aeronautics build used in a modpack.
+## ✨ Features
 
-## Build
+* **Computer Terminal:** Craft and power up an interactive in-game computer terminal.
+* **OS Boot Tape:** Craftable boot media to initialize your terminal system.
+* **Media Playback Integration:** Connects seamlessly with nearby **WaterFrames** displays to play media directly in your world.
 
-From this directory run:
+---
 
-```sh
-./gradlew build
-```
+## 🐛 Found a Bug?
 
-The built mod JAR is written to `build/libs/`. WaterFrames, WaterMedia, and
-CreativeCore are compile-only and are not bundled into the mod.
+If you run into a crash or bug while playing, please open an **[Issue](../../issues)** on this repository and attach your `latest.log` or crash report so I can look into it for a future video update!
 
-## Mod identity
+---
 
-- Mod ID: `tech_enlightenment`
-- Display name: `Tech Enlightenment`
-- Block-entity state is saved as block-entity data; custom ItemStack data is not
-  stored in NBT.
-- The project targets NeoForge 1.21.1 and puts recipes in the singular
-  `data/tech_enlightenment/recipe/` directory.
+## ⚖️ License & Copyright
+
+**Copyright © 2026 LiterallyLinked. All Rights Reserved.**
+
+* **Allowed:** Downloading official releases from this GitHub page for personal gameplay and recording videos/streams (crediting the channel is appreciated!).
+* **Not Allowed:** Re-uploading this mod to other websites, distributing modified versions, or adding it to public modpacks without explicit written permission.
+
+See the [LICENSE](LICENSE) file for the full legal terms.
