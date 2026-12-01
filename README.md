@@ -1,6 +1,6 @@
 # Tech Enlightenment (NeoForge 1.21.1)
 
-Welcome to the official repository for **Tech Enlightenment**, featured on my YouTube channel **[Your YouTube Channel Name]([Your YouTube Channel URL])**!
+Welcome to the official repository for **Tech Enlightenment**, featured on my YouTube channel **LiterallyLinked(https://www.youtube.com/@LiterallyLinked)**!
 
 ---
 
