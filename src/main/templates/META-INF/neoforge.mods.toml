@@ -35,9 +35,6 @@ displayName="${mod_name}" #mandatory
 # A URL for the "homepage" for this mod, displayed in the mod UI
 #displayURL="https://change.me.to.your.mods.homepage.example.invalid/" #optional
 
-# A file name (in the root of the mod JAR) containing a logo for display
-#logoFile="examplemod.png" #optional
-
 # A text field displayed in the mod UI
 #credits="" #optional
 
@@ -46,9 +43,9 @@ displayName="${mod_name}" #mandatory
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-A NeoForge technology mod that adds a prototype computer terminal with a BIOS,
-an installable operating system, a Cobblestone browser, FE storage, and optional
-integrations with WaterFrames and survival-information mods.
+A NeoForge 1.21.1 tech mod featuring a taped-together lab computer, an
+installable Cobblestone OS desktop, mini-apps, FE storage, and optional
+WaterFrames and survival-information integrations.
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.

@@ -10,6 +10,10 @@ public final class TemperatureCompat {
     private TemperatureCompat() {
     }
 
+    public static boolean isAvailable() {
+        return ModList.get().isLoaded("cold_sweat") || ModList.get().isLoaded("toughasnails");
+    }
+
     public static String read(Player player) {
         if (player == null) {
             return "Unavailable";

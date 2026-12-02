@@ -1,3 +1,6 @@
 {
-  "parent": "tech_enlightenment:block/computer_terminal_off"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tech_enlightenment:block/computer_terminal_off"
+  }
 }

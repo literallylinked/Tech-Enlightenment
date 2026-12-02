@@ -116,13 +116,7 @@ configurations {
 }
 
 dependencies {
-    // Optional compile-time API jars supplied by the user. These are not bundled
-    // into Tech Enlightenment and remain optional at runtime.
-    compileOnly files(
-            "../../attached_assets/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.1_1796103913558.jar",
-            "../../attached_assets/watermedia-3.0.2_1796103913559.jar",
-            "../../attached_assets/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1_1796103913559.jar"
-    )
+    compileOnly fileTree(dir: 'libs', include: ['*.jar'])
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

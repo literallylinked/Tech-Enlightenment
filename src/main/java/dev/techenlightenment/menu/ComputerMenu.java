@@ -2,24 +2,29 @@ package dev.techenlightenment.menu;
 
 import dev.techenlightenment.blockentity.ComputerBlockEntity;
 import dev.techenlightenment.registry.ModBlocks;
+import dev.techenlightenment.registry.ModItems;
 import dev.techenlightenment.registry.ModMenus;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.RegistryFriendlyByteBuf;
-import net.minecraft.network.chat.Component;
+import net.minecraft.world.Container;
+import net.minecraft.world.SimpleContainer;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.ContainerLevelAccess;
 import net.minecraft.world.inventory.DataSlot;
+import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 
 public class ComputerMenu extends AbstractContainerMenu {
     public static final int BUTTON_POWER = 0;
-    public static final int BUTTON_INSTALL_OS = 1;
+    public static final int PLAYER_SLOT_START = 1;
+    public static final int PLAYER_SLOT_END = PLAYER_SLOT_START + 36;
 
     private final BlockPos blockPos;
     private final ComputerBlockEntity computer;
     private final ContainerLevelAccess access;
+    private final Container bootDrive;
 
     private int syncedPowered;
     private int syncedOsInstalled;
@@ -41,6 +46,28 @@ public class ComputerMenu extends AbstractContainerMenu {
         this.access = computer != null && computer.getLevel() != null
                 ? ContainerLevelAccess.create(computer.getLevel(), blockPos)
                 : ContainerLevelAccess.NULL;
+        this.bootDrive = computer == null ? new SimpleContainer(1) : computer;
+
+        this.addSlot(new Slot(this.bootDrive, 0, 268, 232) {
+            @Override
+            public boolean mayPlace(ItemStack stack) {
+                return stack.is(ModItems.OS_BOOT_TAPE.get());
+            }
+
+            @Override
+            public int getMaxStackSize() {
+                return 1;
+            }
+        });
+
+        for (int row = 0; row < 3; row++) {
+            for (int column = 0; column < 9; column++) {
+                this.addSlot(new Slot(playerInventory, column + row * 9 + 9, 16 + column * 18, 250 + row * 18));
+            }
+        }
+        for (int column = 0; column < 9; column++) {
+            this.addSlot(new Slot(playerInventory, column, 16 + column * 18, 308));
+        }
 
         this.addDataSlot(new DataSlot() {
             @Override
@@ -82,22 +109,8 @@ public class ComputerMenu extends AbstractContainerMenu {
         if (this.computer == null || !this.stillValid(player)) {
             return false;
         }
-
         if (buttonId == BUTTON_POWER) {
             this.computer.setPowered(!this.computer.isPowered());
-            return true;
-        }
-
-        if (buttonId == BUTTON_INSTALL_OS) {
-            if (!this.computer.isPowered()) {
-                player.displayClientMessage(Component.translatable("message.tech_enlightenment.power_on_first"), true);
-                return true;
-            }
-            if (!this.computer.installOperatingSystem(player)) {
-                player.displayClientMessage(Component.translatable("message.tech_enlightenment.boot_tape_required"), true);
-            } else {
-                player.displayClientMessage(Component.translatable("message.tech_enlightenment.os_installed"), true);
-            }
             return true;
         }
         return false;
@@ -110,7 +123,35 @@ public class ComputerMenu extends AbstractContainerMenu {
 
     @Override
     public ItemStack quickMoveStack(Player player, int index) {
-        return ItemStack.EMPTY;
+        Slot slot = this.slots.get(index);
+        if (!slot.hasItem()) {
+            return ItemStack.EMPTY;
+        }
+
+        ItemStack stack = slot.getItem();
+        ItemStack original = stack.copy();
+        if (index == 0) {
+            if (!this.moveItemStackTo(stack, PLAYER_SLOT_START, PLAYER_SLOT_END, true)) {
+                return ItemStack.EMPTY;
+            }
+        } else if (stack.is(ModItems.OS_BOOT_TAPE.get())) {
+            if (!this.moveItemStackTo(stack, 0, 1, false)) {
+                return ItemStack.EMPTY;
+            }
+        } else if (index < 28) {
+            if (!this.moveItemStackTo(stack, 28, PLAYER_SLOT_END, false)) {
+                return ItemStack.EMPTY;
+            }
+        } else if (!this.moveItemStackTo(stack, PLAYER_SLOT_START, 28, false)) {
+            return ItemStack.EMPTY;
+        }
+
+        if (stack.isEmpty()) {
+            slot.set(ItemStack.EMPTY);
+        } else {
+            slot.setChanged();
+        }
+        return original;
     }
 
     public BlockPos getBlockPos() {

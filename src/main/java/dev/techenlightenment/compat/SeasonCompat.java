@@ -10,6 +10,10 @@ public final class SeasonCompat {
     private SeasonCompat() {
     }
 
+    public static boolean isAvailable() {
+        return ModList.get().isLoaded("sereneseasons");
+    }
+
     public static String read(Level level) {
         if (level == null || !ModList.get().isLoaded("sereneseasons")) {
             return "Season mod not found";
